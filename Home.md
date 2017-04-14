@@ -1,7 +1,7 @@
  <p>✪✪ 本站永久网址 <a href="https://Git.io/88">https://Git.io/88</a> ✪✪</p>
 
 <h2>
-<a id="user-content-一键翻墙--简单快速的翻墙软件--即时更新" class="anchor" href="#%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99--%E7%AE%80%E5%8D%95%E5%BF%AB%E9%80%9F%E7%9A%84%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6--%E5%8D%B3%E6%97%B6%E6%9B%B4%E6%96%B0" aria-hidden="true"><svg aria-hidden="true" class="octicon octicon-link" height="16" version="1.1" viewbox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>一键翻墙 ✪ 简单快速的翻墙软件 ✪ 即时更新</h2>
+<a id="user-content-一键翻墙--简单快速的翻墙软件--即时更新"</a>一键翻墙 ✪ 简单快速的翻墙软件 ✪ 即时更新</h2>
 
 <p>欢迎交流 <img src="https://cloud.githubusercontent.com/assets/13546896/17049389/1688b0e0-4fbb-11e6-8df2-12015de2f1f0.png" alt="QQ">
   3490166426     <img src="https://cloud.githubusercontent.com/assets/13546896/17049462/7918aabc-4fbb-11e6-99ef-246386fd053d.png" alt="1463625738660151155">     freeland_2016</p>
